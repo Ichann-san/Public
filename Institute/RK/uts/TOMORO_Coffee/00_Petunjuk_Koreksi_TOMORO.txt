@@ -1,0 +1,38 @@
+TOMORO COFFEE - UTS REKAYASA KEBUTUHAN
+Versi 1.0 | Maulana | 30 November 2026
+
+Laporan Google Docs berada pada tab TOMORO Coffee:
+https://docs.google.com/document/d/1usTni9bZcUAWB2rPpHCBtMDmD43lK1t5kOkQV4fsnsk/edit?tab=t.kcfoqetim9rt
+Tab Laporan StudentConnect dan Template tidak diubah.
+
+BERKAS
+00_Proposal_TOMORO_Coffee.docx (2 halaman)
+A_Value_Proposition_Pelanggan_TOMORO.docx (7 halaman)
+B_Main_Use_Case_TOMORO.mdj
+C_Detail_Pemesanan_TOMORO.mdj
+C_Deskripsi_Use_Case_Pemesanan_TOMORO.docx (25 halaman)
+
+Main use case memuat UC00-UC09. Fokus detail: UC03 Memesan Produk,
+dengan alur rinci UC03.P Memesan untuk Pickup.
+Model detail memiliki 3 diagram, 10 include, 4 extend,
+3 extension point, dan 2 generalization untuk varian Pickup/Delivery.
+Kondisi perluasan, pemilik extension point, dan referensi model diperiksa.
+Pemeriksaan berkas MDJ bersifat struktural; pembukaan melalui StarUML
+belum diverifikasi pada sesi ini.
+
+BUKTI DAN BATAS
+Sumber resmi internet diberi ID R; screenshot pengguna S1-S4;
+keterangan pengguna tentang QR serta nomor urut diberi ID U1.
+Screenshot versi 3.8.0 mendukung pemilihan gerai, perubahan gerai,
+Sold Out, opsi produk, checkout, poin, metode pembayaran, dan riwayat.
+QR keanggotaan pada halaman Me/Member dibedakan dari QR pesanan baru.
+Nomor urut dan pergantian operasional pukul 08.00, termasuk gerai 24 jam,
+mengikuti U1 dan ditandai A09. Nomor urut bukan ID transaksi global.
+
+Belum ada uji transaksi baru, hasil pembayaran, serah terima, refund,
+atau layar operasional staf. Asumsi A01-A09 dicantumkan pada laporan.
+Harga, rasio poin, pilihan pembayaran, serta syarat promo pada contoh
+tidak ditetapkan sebagai ketentuan permanen untuk semua pelanggan.
+
+Folder screenshots tetap utuh. Folder _work berisi sumber penyusunan,
+referensi, dan hasil render pemeriksaan internal.
