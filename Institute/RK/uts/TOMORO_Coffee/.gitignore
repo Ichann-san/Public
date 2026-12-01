@@ -1,0 +1,10 @@
+# Internal exports, render checks, scripts, and model backups.
+_work/
+
+# App screenshots can contain account details and personal notifications.
+screenshots/
+
+# Office locks and Python caches.
+~$*
+__pycache__/
+*.py[cod]
